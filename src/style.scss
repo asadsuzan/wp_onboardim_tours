@@ -1,0 +1,17 @@
+.wp-block-onboarding-tours-tour {
+  box-sizing: border-box;
+
+  * {
+    box-sizing: border-box;
+  }
+
+  .obtp_onboarding_highlight_item{
+    position: relative;
+    z-index: 9999;
+    box-shadow: 0 0 0 4px rgba(255, 193, 7, 0.8);
+    border: 3px solid red;
+
+  }
+
+
+}

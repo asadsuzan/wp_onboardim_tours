@@ -1,0 +1,167 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "onboarding-tours/tour",
+	"version": "1.0.0",
+	"title": "Onboarding Tours",
+	"category": "widgets",
+	"description": "Short description of the Onboarding Tours",
+	"keywords": [
+		"Onboarding Tours"
+	],
+	"textdomain": " onboarding-tours",
+	"attributes": {
+		"alignment": {
+			"type": "string",
+			"default": "center"
+		},
+		"purposeType": {
+			"type": "string",
+			"default": "default"
+		},
+		"steps":{
+			"type":"array",
+			"default":[]
+		},
+		"styles": {
+			"type": "object",
+			"default": {
+				"wpBlockBBlocksTestPurpose": {
+					"boxSizing": "border-box"
+				},
+				"all": {
+					"boxSizing": "border-box"
+				},
+				"cardContainer": {
+					"position": "relative",
+					"width": "360px",
+					"maxWidth": "90%",
+					"transformStyle": "preserve-3d",
+					"perspective": "1000px"
+				},
+				"card": {
+					"backgroundColor": "rgba(100, 50, 20, 0.70)",
+					"backdropFilter": "blur(12px)",
+					"webkitBackdropFilter": "blur(12px)",
+					"borderRadius": "28px",
+					"padding": "24px",
+					"color": "#E5E7EB",
+					"boxShadow": "0 12px 35px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 190, 120, 0.20) inset",
+					"position": "relative",
+					"zIndex": "1",
+					"overflow": "hidden",
+					"transformStyle": "preserve-3d"
+				},
+				"cardTitle": {
+					"fontSize": "1.375rem",
+					"fontWeight": "700",
+					"color": "#F9FAFB",
+					"marginBottom": "8px",
+					"transform": "translateZ(20px)"
+				},
+				"cardPrice": {
+					"fontSize": "3.25rem",
+					"fontWeight": "800",
+					"color": "#FFFFFF",
+					"marginBottom": "6px",
+					"transform": "translateZ(20px)"
+				},
+				"cardPriceCurrency": {
+					"fontSize": "1.875rem",
+					"fontWeight": "500",
+					"verticalAlign": "super",
+					"marginRight": "4px",
+					"color": "#FDBA74"
+				},
+				"cardPricePeriod": {
+					"fontSize": "1.05rem",
+					"fontWeight": "500",
+					"color": "#D1D5DB"
+				},
+				"cardDescription": {
+					"fontSize": "0.925rem",
+					"color": "#B0B6BF",
+					"marginBottom": "20px",
+					"lineHeight": "1.6",
+					"transform": "translateZ(20px)"
+				},
+				"featuresList": {
+					"listStyle": "none",
+					"padding": "0",
+					"marginBottom": "24px",
+					"transform": "translateZ(20px)"
+				},
+				"featuresListLi": {
+					"display": "flex",
+					"alignItems": "center",
+					"fontSize": "0.9rem",
+					"marginBottom": "12px",
+					"color": "#D1D5DB"
+				},
+				"rotatingDiscSvg": {
+					"width": "20px",
+					"height": "20px",
+					"marginRight": "12px",
+					"animation": "spin 3s linear infinite"
+				},
+				"rotatingDiscSvgCircle": {
+					"stroke": "#FDBA74",
+					"strokeWidth": "2",
+					"strokeDasharray": "10 5"
+				},
+				"ctaButton": {
+					"backgroundColor": "rgba(255, 150, 80, 0.25)",
+					"backdropFilter": "blur(8px)",
+					"webkitBackdropFilter": "blur(8px)",
+					"color": "#FFFFFF",
+					"fontWeight": "600",
+					"fontSize": "1rem",
+					"padding": "14px 0",
+					"width": "100%",
+					"border": "1px solid rgba(255, 190, 120, 0.3)",
+					"borderRadius": "20px",
+					"cursor": "pointer",
+					"transition": "all 0.3s ease",
+					"boxShadow": "0 5px 15px rgba(255, 100, 0, 0.25)",
+					"textTransform": "uppercase",
+					"letterSpacing": "0.5px",
+					"transform": "translateZ(20px)"
+				},
+				"ctaButtonHover": {
+					"backgroundColor": "rgba(255, 160, 90, 0.40)",
+					"borderColor": "rgba(255, 200, 140, 0.4)",
+					"transform": "translateY(-2px) scale(1.02) translateZ(20px)",
+					"boxShadow": "0 7px 20px rgba(255, 100, 0, 0.35)"
+				},
+				"ctaButtonActive": {
+					"transform": "translateY(-1px) scale(0.98) translateZ(20px)",
+					"backgroundColor": "rgba(255, 140, 70, 0.45)"
+				},
+				"energyCanvas": {
+					"position": "absolute",
+					"top": "50%",
+					"left": "50%",
+					"transform": "translate(-50%, -50%)",
+					"zIndex": "0",
+					"pointerEvents": "none",
+					"maxWidth": "100%"
+				}
+			}
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"html": false
+	},
+	"example": {
+		"attributes": {}
+	},
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./view.css",
+	"render": "file:./render.php",
+	"viewScript": "file:./view.js"
+}
